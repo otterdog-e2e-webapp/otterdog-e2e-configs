@@ -6,14 +6,14 @@
       "config_dir": "orgs"
     },
     "github": {
-      "config_repo": "e2e-tp9sxt4a-config"
+      "config_repo": "e2e-tpa9ieda-config"
     }
   },
   "organizations": [
     {
       "name": "otterdog-e2e-webapp",
       "github_id": "otterdog-e2e-webapp",
-      "config_repo": "e2e-tp9sxt4a-config",
+      "config_repo": "e2e-tpa9ieda-config",
       "admin_teams": [
         "otterdog-admins"
       ],
