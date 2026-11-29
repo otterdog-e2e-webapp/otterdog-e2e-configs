@@ -1,0 +1,5 @@
+type: macos_large_runners
+name: e2e tp9sxt4a global macos
+description: e2e tp9sxt4a global macos description
+config:
+  allowed: false
