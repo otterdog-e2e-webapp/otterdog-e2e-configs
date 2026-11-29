@@ -1,6 +1,0 @@
-id: e2e-tp9sxt4a-w-bp-load-dup
-type: pin_workflow
-name: e2e tp9sxt4a global dup
-config:
-  repo_selector:
-    name_pattern: e2e-tp9sxt4a-w-bp-load-nomatch
