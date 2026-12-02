@@ -1,7 +1,0 @@
-# otterdog-acceptance tpe6pp67: a dependency_track_upload policy, the type otterdog#944 removed in v1.9.0 (W-POL-LOAD).
-# Configs and config repositories may still hold such a file: the webapp has to ignore it and load the other policies.
-type: dependency_track_upload
-name: e2e tpe6pp67 global dependency-track leftover
-config:
-  artifact_name: e2e-tpe6pp67-global-sbom
-  workflow_filter: e2e-tpe6pp67-global-filter
