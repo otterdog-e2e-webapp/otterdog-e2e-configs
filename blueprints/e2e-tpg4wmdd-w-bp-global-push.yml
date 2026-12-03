@@ -1,0 +1,6 @@
+id: e2e-tpg4wmdd-w-bp-global-push
+type: pin_workflow
+name: e2e tpg4wmdd global pushed
+config:
+  repo_selector:
+    name_pattern: e2e-tpg4wmdd-w-bp-global-push-nomatch
