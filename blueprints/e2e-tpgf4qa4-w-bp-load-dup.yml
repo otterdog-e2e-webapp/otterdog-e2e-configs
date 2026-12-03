@@ -1,6 +1,0 @@
-id: e2e-tpgf4qa4-w-bp-load-dup
-type: pin_workflow
-name: e2e tpgf4qa4 global dup
-config:
-  repo_selector:
-    name_pattern: e2e-tpgf4qa4-w-bp-load-nomatch
