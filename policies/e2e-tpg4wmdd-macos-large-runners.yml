@@ -1,0 +1,5 @@
+type: macos_large_runners
+name: e2e tpg4wmdd global macos
+description: e2e tpg4wmdd global macos description
+config:
+  allowed: false
