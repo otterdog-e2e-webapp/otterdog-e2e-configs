@@ -1,0 +1,5 @@
+type: macos_large_runners
+name: e2e tpmg1g47 global macos
+description: e2e tpmg1g47 global macos description
+config:
+  allowed: false
