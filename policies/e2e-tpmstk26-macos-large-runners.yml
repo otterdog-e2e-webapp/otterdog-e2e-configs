@@ -1,0 +1,5 @@
+type: macos_large_runners
+name: e2e tpmstk26 global macos
+description: e2e tpmstk26 global macos description
+config:
+  allowed: false
