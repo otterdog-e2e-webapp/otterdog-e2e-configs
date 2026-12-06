@@ -1,6 +1,0 @@
-id: e2e-tpmg1g47-w-bp-load-dup
-type: pin_workflow
-name: e2e tpmg1g47 global dup
-config:
-  repo_selector:
-    name_pattern: e2e-tpmg1g47-w-bp-load-nomatch
