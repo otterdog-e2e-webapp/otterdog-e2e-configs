@@ -1,6 +1,0 @@
-id: e2e-tpoe6078-w-bp-global-push
-type: pin_workflow
-name: e2e tpoe6078 global pushed
-config:
-  repo_selector:
-    name_pattern: e2e-tpoe6078-w-bp-global-push-nomatch
