@@ -1,0 +1,6 @@
+id: e2e-tpwbdr6e-w-bp-global-push
+type: pin_workflow
+name: e2e tpwbdr6e global pushed
+config:
+  repo_selector:
+    name_pattern: e2e-tpwbdr6e-w-bp-global-push-nomatch
