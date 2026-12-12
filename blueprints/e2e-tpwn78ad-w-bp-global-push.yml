@@ -1,6 +1,0 @@
-id: e2e-tpwn78ad-w-bp-global-push
-type: pin_workflow
-name: e2e tpwn78ad global pushed
-config:
-  repo_selector:
-    name_pattern: e2e-tpwn78ad-w-bp-global-push-nomatch
