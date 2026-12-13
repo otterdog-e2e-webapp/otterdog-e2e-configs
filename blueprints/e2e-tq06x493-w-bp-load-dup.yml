@@ -1,6 +1,0 @@
-id: e2e-tq06x493-w-bp-load-dup
-type: pin_workflow
-name: e2e tq06x493 global dup
-config:
-  repo_selector:
-    name_pattern: e2e-tq06x493-w-bp-load-nomatch
