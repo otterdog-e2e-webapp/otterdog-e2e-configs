@@ -1,5 +1,0 @@
-type: macos_large_runners
-name: e2e tq25tpae global macos
-description: e2e tq25tpae global macos description
-config:
-  allowed: false
