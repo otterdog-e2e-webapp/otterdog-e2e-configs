@@ -1,6 +1,0 @@
-id: e2e-tq8v6nfd-w-bp-global-push
-type: pin_workflow
-name: e2e tq8v6nfd global pushed
-config:
-  repo_selector:
-    name_pattern: e2e-tq8v6nfd-w-bp-global-push-nomatch
