@@ -1,0 +1,6 @@
+id: e2e-tqe49x0d-w-bp-global-push
+type: pin_workflow
+name: e2e tqe49x0d global pushed
+config:
+  repo_selector:
+    name_pattern: e2e-tqe49x0d-w-bp-global-push-nomatch
