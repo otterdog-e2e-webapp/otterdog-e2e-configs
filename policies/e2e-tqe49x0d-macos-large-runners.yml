@@ -1,5 +1,0 @@
-type: macos_large_runners
-name: e2e tqe49x0d global macos
-description: e2e tqe49x0d global macos description
-config:
-  allowed: false
