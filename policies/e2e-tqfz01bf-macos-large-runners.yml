@@ -1,0 +1,5 @@
+type: macos_large_runners
+name: e2e tqfz01bf global macos
+description: e2e tqfz01bf global macos description
+config:
+  allowed: false
