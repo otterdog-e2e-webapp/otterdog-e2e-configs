@@ -2,18 +2,18 @@
   "defaults": {
     "base_url": "https://otterdog.invalid",
     "jsonnet": {
-      "base_template": "https://github.com/eclipse-csi/otterdog#otterdog/resources/defaults/otterdog-defaults.libsonnet@62309c753eb6e6aa38d9f5cd8d58185acfd7b7df",
+      "base_template": "https://github.com/eclipse-csi/otterdog#otterdog/resources/defaults/otterdog-defaults.libsonnet@9053c11ec73b162f022b83db7d3f7a417e701e86",
       "config_dir": "orgs"
     },
     "github": {
-      "config_repo": "e2e-tqegv1de-config"
+      "config_repo": "e2e-tqfz01bf-config"
     }
   },
   "organizations": [
     {
       "name": "otterdog-e2e-webapp",
       "github_id": "otterdog-e2e-webapp",
-      "config_repo": "e2e-tqegv1de-config",
+      "config_repo": "e2e-tqfz01bf-config",
       "admin_teams": [
         "otterdog-admins"
       ],
