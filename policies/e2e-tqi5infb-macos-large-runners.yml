@@ -1,5 +1,0 @@
-type: macos_large_runners
-name: e2e tqi5infb global macos
-description: e2e tqi5infb global macos description
-config:
-  allowed: false
