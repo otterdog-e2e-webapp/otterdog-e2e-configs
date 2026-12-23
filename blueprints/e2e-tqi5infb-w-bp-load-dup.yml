@@ -1,6 +1,0 @@
-id: e2e-tqi5infb-w-bp-load-dup
-type: pin_workflow
-name: e2e tqi5infb global dup
-config:
-  repo_selector:
-    name_pattern: e2e-tqi5infb-w-bp-load-nomatch
