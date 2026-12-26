@@ -1,0 +1,5 @@
+type: macos_large_runners
+name: e2e tqnokp11 global macos
+description: e2e tqnokp11 global macos description
+config:
+  allowed: false
