@@ -1,6 +1,0 @@
-id: e2e-tqr58dff-w-bp-load-dup
-type: pin_workflow
-name: e2e tqr58dff global dup
-config:
-  repo_selector:
-    name_pattern: e2e-tqr58dff-w-bp-load-nomatch
